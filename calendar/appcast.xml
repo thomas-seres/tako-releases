@@ -3,6 +3,72 @@
     <channel>
         <title>Tako Calendar</title>
         <item>
+            <title>Tako Calendar 0.7.0</title>
+            <pubDate>Tue, 29 Dec 2026 21:15:15 +0100</pubDate>
+            <sparkle:version>0.7.0</sparkle:version>
+            <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>✨ Features</h3>
+<ul>
+<li><b>calendar:</b> add a guided repair for out-of-date calendar accounts</li>
+<li><b>calendar:</b> choose how notifications show</li>
+</ul>
+<h3>🐛 Bug Fixes</h3>
+<ul>
+<li><b>calendar:</b> confirm bulk deletions in audit</li>
+<li><b>calendar:</b> edit the occurrence that was clicked</li>
+<li><b>calendar:</b> keep an event's time when its new day changes the clocks</li>
+<li><b>calendar:</b> keep the calendar tab in place when it reloads</li>
+<li><b>calendar:</b> make the menu bar panel's shortcuts work</li>
+<li><b>calendar:</b> pause sync before removing every mirror</li>
+<li><b>calendar:</b> report a restore, import or reset that failed</li>
+<li><b>calendar:</b> run one sync cycle at a time</li>
+<li><b>calendar:</b> say that reminders need the app running</li>
+<li><b>calendar:</b> say why an event edit failed</li>
+<li><b>calendar:</b> show events already under way on the dashboard</li>
+<li><b>calendar:</b> sign every calendar out of a google account at once</li>
+<li><b>calendar:</b> space out mirror color retries that keep failing</li>
+<li><b>calendar:</b> start syncing when onboarding finishes</li>
+<li><b>calendar:</b> stop reminders that shouldn't fire</li>
+<li><b>calendar:</b> stop two calendars from sharing a sync prefix</li>
+<li><b>calendar:</b> wait before deleting a mirror whose event is missing</li>
+<li><b>claude:</b> keep the session when a token refresh fails</li>
+<li>keep a config file that can't be read</li>
+</ul>
+<h3>⚡ Performance</h3>
+<ul>
+<li><b>calendar:</b> read the activity log off the main actor</li>
+</ul>
+<h3>🧹 Internal</h3>
+<ul>
+<li><b>calendar:</b> ask for calendar access in one place</li>
+<li><b>calendar:</b> draw the dashboard's warnings with one card</li>
+<li><b>calendar:</b> drop the access prompts hidden behind the modal</li>
+<li><b>calendar:</b> find and delete mirrors one way</li>
+<li><b>calendar:</b> give the app model's web links their own file</li>
+<li><b>calendar:</b> import combine where a timer needs it</li>
+<li><b>calendar:</b> move the calendar picker sheet to its own file</li>
+<li><b>calendar:</b> move the calendar web links to core</li>
+<li><b>calendar:</b> reuse the core's overlap clustering in the day list</li>
+<li><b>calendar:</b> send google calendar requests from one place</li>
+<li><b>calendar:</b> share the calendar editor fields</li>
+<li><b>calendar:</b> share the collapsible section header</li>
+<li><b>calendar:</b> share the onboarding hero clip</li>
+<li><b>calendar:</b> share the reminder offset chips</li>
+<li><b>calendar:</b> share the today pill</li>
+<li><b>calendar:</b> split the calendar card out of the settings page</li>
+<li><b>calendar:</b> write free time the same way from one place</li>
+<li>remove code nothing calls</li>
+<li><b>ui:</b> keep a single hand-cursor modifier</li>
+</ul>
+<h3>📝 Documentation</h3>
+<ul>
+<li><b>calendar:</b> point to where a calendar is made primary</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/thomas-seres/tako-releases/releases/download/calendar-v0.7.0/TakoCalendar-0.7.0.dmg" length="12069621" type="application/octet-stream" sparkle:edSignature="ouz5LYJ/OUKhMjCQUR4nFuYazWtOzISIm8Prfq5lRh5zW9jsr0k756Z7y7MI5bmX3HVZdiwCZHS8jZONU3VJAA=="></enclosure>
+        </item>
+        <item>
             <title>Tako Calendar 0.6.0</title>
             <pubDate>Tue, 24 Nov 2026 10:33:34 +0100</pubDate>
             <sparkle:version>0.6.0</sparkle:version>
