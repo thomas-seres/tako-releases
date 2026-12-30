@@ -3,6 +3,20 @@
     <channel>
         <title>Tako Calendar</title>
         <item>
+            <title>Tako Calendar 0.8.0</title>
+            <pubDate>Wed, 30 Dec 2026 21:34:21 +0100</pubDate>
+            <sparkle:version>0.8.0</sparkle:version>
+            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>✨ Features</h3>
+<ul>
+<li><b>calendar:</b> ask google for narrower access</li>
+<li><b>calendar:</b> link the privacy policy and a contact address</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/thomas-seres/tako-releases/releases/download/calendar-v0.8.0/TakoCalendar-0.8.0.dmg" length="12077214" type="application/octet-stream" sparkle:edSignature="XLgQcxLhaXXYtVl6PxiRRZcBjUblLRxPdq2mhYl190pinuL83ndV6rhw26qewhNZyKkDhjpBm+raCAVH5KGDDA=="></enclosure>
+        </item>
+        <item>
             <title>Tako Calendar 0.7.0</title>
             <pubDate>Tue, 29 Dec 2026 21:15:15 +0100</pubDate>
             <sparkle:version>0.7.0</sparkle:version>
